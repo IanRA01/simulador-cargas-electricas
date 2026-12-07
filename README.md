@@ -1,7 +1,11 @@
 # Simulador de Cargas Eléctricas, Fuerzas y Campo Eléctrico
 
-**Integrantes:**
+**Integrante:**
 - Romero Alfaro Ian
+
+## Acceso al Simulador en Línea
+El simulador se encuentra desplegado en la nube utilizando Streamlit Community Cloud. Puede acceder a la versión completamente funcional sin necesidad de instalación a través del siguiente enlace:
+[Abrir Simulador de Cargas Eléctricas](https://simulador-cargas-electricas-icadbeudsokt4iww9mxpcp.streamlit.app/)
 
 ## Descripción General
 Herramienta interactiva hecha en Python para modelar arreglos de cargas eléctricas puntuales en 1D y 2D. A partir de la magnitud con signo y la posición de cada carga definida por el usuario, el programa calcula las distancias y fuerzas individuales sobre una carga seleccionada, obtiene la fuerza neta por superposición vectorial (con magnitud, sentido en 1D o dirección y componentes en 2D), evalúa el campo eléctrico resultante en puntos específicos y despliega todo el sistema en un plano cartesiano junto con los resultados numéricos debajo.
@@ -47,6 +51,6 @@ Para evitar resultados inconsistentes o errores matemáticos, el programa incluy
 En **Visualización del Sistema** (gráfica superior) y **Resultados Numéricos** (pestañas inferiores), la información se representa así:
 - **Cargas Eléctricas:** Círculos en tono rojo carmesí para cargas positivas (`+`), azul intenso para cargas negativas (`−`) y gris para cargas de $0\text{ C}$, indicando su etiqueta (`q1`, `q2`, etc.) y marcando la carga objetivo.
 - **Fuerza Neta:** Flecha naranja intensa que parte desde la carga analizada en la dirección de la fuerza resultante.
-- **Componentes de Fuerza (Opcional en 2D):** Líneas punteadas/discontinuas en ámbar ($F_x$) y verde azulado ($F_y$) que muestran la descomposición vectorial.
+- **Componentes de Fuerza (Opcional en 2D):** Líneas discontinuas en ámbar ($F_x$) y verde azulado ($F_y$) que muestran la descomposición vectorial.
 - **Vectores de Campo Eléctrico:** Rombos oscuros para los puntos de campo (`P1`, `P2`, ...) de los cuales salen flechas moradas indicando el campo total en cada punto, con líneas punteadas opcionales en azul celeste ($E_x$) y rosa ($E_y$) en 2D.
 - **Mapa de Campo Vectorial (Opcional):** Flechas grises semitransparentes distribuidas en el dominio que ilustran la orientación general del campo.
