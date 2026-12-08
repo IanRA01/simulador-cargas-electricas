@@ -1,6 +1,6 @@
 # Simulador de Cargas Eléctricas, Fuerzas y Campo Eléctrico
 
-**Integrante:**
+**Desarrollado por:**
 - Romero Alfaro Ian
 
 ## Acceso al Simulador en Línea
@@ -36,9 +36,9 @@ Para comprobar el comportamiento del simulador en los tres escenarios solicitado
 
 ## Fundamento de los Cálculos
 Los cálculos del simulador se basan en las siguientes expresiones:
-- **Ley de Coulomb:** Calcula la magnitud de la fuerza entre pares de cargas mediante $F=k\frac{|q_{1}q_{2}|}{r^{2}}$, empleando $k=8.99\times10^{9}\text{ N}\cdot\text{m}^{2}/\text{C}^{2}$ y asignando el signo de interacción según el producto de las cargas.
-- **Superposición y Fuerza Neta:** Suma vectorialmente las fuerzas ejercidas por el resto de las cargas sobre la carga elegida ($\vec{F}_{\text{neta}}=\sum_{i}\vec{F}_{i}$), trabajando con sus componentes $F_{x}$ y $F_{y}$ para obtener magnitud y ángulo o sentido.
-- **Campo Eléctrico:** Determina el aporte de cada carga en cada punto de evaluación mediante $E=k\frac{|q|}{r^{2}}$ y suma vectorialmente las contribuciones ($\vec{E}_{\text{total}}=\sum_{i}\vec{E}_{i}$).
+- **Ley de Coulomb:** Calcula la magnitud de la fuerza entre pares de cargas mediante $F = k\frac{|q_1 q_2|}{r^2}$, empleando $k = 8.99 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ y asignando el signo de interacción según el producto de las cargas.
+- **Superposición y Fuerza Neta:** Suma vectorialmente las fuerzas ejercidas por el resto de las cargas sobre la carga elegida, $\vec{F}_{\text{neta}} = \sum_{i} \vec{F}_{i}$, trabajando con sus componentes $F_x$ y $F_y$ para obtener magnitud y ángulo o sentido.
+- **Campo Eléctrico:** Determina el aporte de cada carga en cada punto de evaluación mediante $E = k\frac{|q|}{r^2}$ y suma vectorialmente las contribuciones, $\vec{E}_{\text{total}} = \sum_{i} \vec{E}_{i}$.
 
 ## Controles y Validaciones
 Para evitar resultados inconsistentes o errores matemáticos, el programa incluye:
