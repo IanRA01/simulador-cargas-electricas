@@ -37,8 +37,8 @@ Para comprobar el comportamiento del simulador en los tres escenarios solicitado
 ## Fundamento de los Cálculos
 Los cálculos del simulador se basan en las siguientes expresiones:
 - **Ley de Coulomb:** Calcula la magnitud de la fuerza entre pares de cargas mediante $F = k\frac{|q_1 q_2|}{r^2}$, empleando $k = 8.99 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2$ y asignando el signo de interacción según el producto de las cargas.
-- **Superposición y Fuerza Neta:** Suma vectorialmente las fuerzas ejercidas por el resto de las cargas sobre la carga elegida, $\vec{F}_{\text{neta}} = \sum_{i} \vec{F}_{i}$, trabajando con sus componentes $F_x$ y $F_y$ para obtener magnitud y ángulo o sentido.
-- **Campo Eléctrico:** Determina el aporte de cada carga en cada punto de evaluación mediante $E = k\frac{|q|}{r^2}$ y suma vectorialmente las contribuciones, $\vec{E}_{\text{total}} = \sum_{i} \vec{E}_{i}$.
+- **Superposición y Fuerza Neta:** Para hallar la fuerza total sobre una partícula objetivo, se suman vectorialmente las contribuciones de todas las demás cargas: $\vec{F}_{neta}=\sum\vec{F}_i$. Para lograrlo programáticamente, la fuerza individual se divide en componentes ortogonales ( $F_x=F\cos(\theta)$ y $F_y=F\sin(\theta)$ ).
+- **Campo Eléctrico:** La contribución al campo eléctrico provista por cada carga en un punto específico se obtiene con $E=k\frac{|q|}{r^2}$. El campo vectorial total sobre la coordenada dada es $\vec{E}_{total}=\sum\vec{E}_i$.
 
 ## Controles y Validaciones
 Para evitar resultados inconsistentes o errores matemáticos, el programa incluye:
